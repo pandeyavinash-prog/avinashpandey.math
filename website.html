@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Avinash Pandey | PhD Mathematics, UNT</title>
+
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+
+<!-- MathJax -->
+<script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+
+<style>
+:root {
+    --primary: #00c853;
+    --accent: #22c55e;
+    --bg: #020617;
+    --card: rgba(255,255,255,0.12);
+    --text: #f8fafc;
+    --muted: rgba(255,255,255,0.75);
+}
+
+body.light {
+    --bg: #f8fafc;
+    --card: rgba(0,0,0,0.06);
+    --text: #020617;
+    --muted: #334155;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at top, #022c22, var(--bg));
+    color: var(--text);
+    transition: all 0.3s ease;
+}
+
+/* HEADER */
+header {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.6rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.85;
+}
+
+/* TOGGLE */
+.toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    cursor: pointer;
+    font-size: 1.2rem;
+}
+
+/* LAYOUT */
+.container {
+    max-width: 1200px;
+    margin: -100px auto 80px;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 40px;
+}
+
+.glass {
+    background: var(--card);
+    backdrop-filter: blur(14px);
+    border-radius: 20px;
+    padding: 25px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.4);
+}
+
+/* SIDEBAR */
+.profile {
+    width: 220px;
+    border-radius: 50%;
+    border: 4px solid rgba(255,255,255,0.5);
+    margin-bottom: 20px;
+}
+
+.tag {
+    display: inline-block;
+    margin: 5px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: linear-gradient(135deg, var(--primary), var(--accent));
+    font-size: 0.8rem;
+}
+
+/* CONTENT */
+h2 {
+    font-family: 'Playfair Display', serif;
+    margin-bottom: 10px;
+}
+
+p { line-height: 1.8; color: var(--muted); }
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* DEMO BOX */
+.demo {
+    margin-top: 20px;
+    padding: 18px;
+    border-radius: 14px;
+    background: rgba(255,255,255,0.08);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .container { grid-template-columns: 1fr; }
+}
+
+
+</style>
+</head>
+
+<body>
+
+<div class="toggle" onclick="document.body.classList.toggle('light')">🌓</div>
+
+<header>
+    <div class="hero">
+        <h1>Avinash Pandey</h1>
+        <p>PhD Student in Mathematics · University of North Texas</p>
+    </div>
+</header>
+
+<section class="container">
+
+<!-- SIDEBAR -->
+<aside class="glass" style="text-align:center">
+    <img src="https://math.unt.edu/people/photos/pandey_avinash.jpg" class="profile">
+    <p>
+        📧 Avinash.Pandey@unt.edu<br>
+        📍 Denton, Texas, USA
+    </p>
+
+    <h2>Research Interests</h2>
+    <span class="tag">Algebraic Number Theory</span>
+    <span class="tag">Integer Partitions</span>
+    <span class="tag">Arithmetic Geometry</span>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="glass">
+
+<h2>About Me</h2>
+<p>
+I am currently a PhD student in Mathematics at the
+<strong>University of North Texas</strong>.
+My research interests include algebraic number theory,
+integer partitions, and arithmetic geometry.
+I completed my M.Sc. in Mathematics from
+<strong>IIT Gandhinagar</strong>.
+</p>
+
+<h2>Research Experience</h2>
+<ul>
+    <li>
+        <strong>S-unit Theorem and Applications</strong><br>
+        Advisor: Prof. Veekesh Kumar · 2023–2024 · IIT Dharwad
+    </li>
+
+    <li>
+        <strong>Chebotarev Density Theorem</strong><br>
+        Advisor: Prof. Arvind Kumar · Summer 2023 · IIT Jammu
+    </li>
+
+    <li>
+        <strong>Finiteness of the Class Group</strong><br>
+        M.Sc. Project · 2024 · IIT Gandhinagar
+    </li>
+
+    <li>
+        <strong>History of Mathematics in India (HoMI) Project</strong><br>
+        Supervisor: Prof. Tanya Kaushal Srivastava · 2024 · IIT Gandhinagar
+    </li>
+</ul>
+
+ <h2>Examples Reflecting Research Interests</h2>
+
+<div class="demo">
+    <h3>Rogers–Ramanujan Identity (I)</h3>
+    <p>
+        \[
+        \sum_{n=0}^{\infty} \frac{q^{n^2}}{(q;q)_n}
+        =
+        \prod_{m=0}^{\infty}
+        \frac{1}{(1-q^{5m+1})(1-q^{5m+4})}
+        \]
+    </p>
+
+    <p>
+        Continued fraction representation:
+        \[
+        1+\cfrac{q}{1+\cfrac{q^2}{1+\cfrac{q^3}{1+\ddots}}}
+        \]
+    </p>
+</div>
+
+<div class="demo">
+     
+
+   
+         <h3>S-unit Group Structure</h3>
+    <p>
+        \[
+        U_S \cong \mu_K \times \mathbb{Z}^{|S|-1}
+        \]
+    </p>
+     
+        Here \(U_S=\mathcal{O}_{K,S}^\times\) is the group of \(S\)-units of a number field \(K\),
+        \(\mu_K\) denotes the roots of unity in \(K\),
+        and \(|S|\) is the number of places in \(S\).
+    </p>
+    
+</div>
+
+<div class="demo">
+    <h3>Arithmetic Sums</h3>
+    <p>
+        \[
+        \sum_{n \le x} d^2(n^2-1)
+        \]
+    </p>
+</div>
+
+</div>
+
+</main>
+
+</section>
+
+<footer>
+© 2026 Avinash Pandey · Mathematics · University of North Texas
+</footer>
+
+</body>
+</html>
+
